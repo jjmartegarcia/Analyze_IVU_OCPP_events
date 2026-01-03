@@ -1,0 +1,1786 @@
+{
+  "summary": {
+    "files_processed": 1,
+    "total_sessions": 4,
+    "sessions_with_cms_profile": 4,
+    "sessions_without_cms_profile": 0,
+    "percentage_with_cms_profile": 100.0,
+    "unique_vehicles": 4,
+    "unique_charge_points": 3
+  },
+  "sessions": [
+    {
+      "transaction_id": 32,
+      "charge_point_id": "HVC14",
+      "connector_id": 1,
+      "vehicle_id": "VID:001681052F2C",
+      "start_time": "2025-12-30T23:13:16.216Z",
+      "stop_time": null,
+      "meter_start": 162555,
+      "meter_stop": null,
+      "energy_consumed_kwh": null,
+      "stop_reason": null,
+      "authorization_status": "Accepted",
+      "has_cms_profile": true,
+      "profile_update_count": 12,
+      "profile_summary": "CMS PROFIEL ACTIEF - 12 update(s), initial: 5000W, max: 90000W",
+      "charging_profiles": [
+        {
+          "profile_id": 3,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:29.489+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2188,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 2480,
+              "limit": 25000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:29.540+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2026,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:34.633+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2016,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 3,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:34.559+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2178,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 2470,
+              "limit": 25000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 3,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:39.534+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2178,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 2470,
+              "limit": 25000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:39.716+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2016,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 3,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:54.658+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2178,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 2470,
+              "limit": 25000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:54.840+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2016,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:01.872+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2016,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 3,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:04.561+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2178,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 2470,
+              "limit": 25000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 3,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:09.437+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2178,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 2319,
+              "limit": 25000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:09.508+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2016,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "transaction_id": 63,
+      "charge_point_id": "HVC18",
+      "connector_id": 2,
+      "vehicle_id": "VID:001681052EDA",
+      "start_time": "2025-12-30T23:00:40.029Z",
+      "stop_time": null,
+      "meter_start": 881584,
+      "meter_stop": null,
+      "energy_consumed_kwh": null,
+      "stop_reason": null,
+      "authorization_status": "Accepted",
+      "has_cms_profile": true,
+      "profile_update_count": 29,
+      "profile_summary": "CMS PROFIEL ACTIEF - 29 update(s), initial: 5000W, max: 90000W",
+      "charging_profiles": [
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 5000,
+          "timestamp": "2025-12-31T00:00:54.337+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:00:59.322+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2069,
+              "limit": 67500
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:01:02.911+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:03:04.106+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:03:04.334+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:03:09.324+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:03:16.586+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:05:29.335+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:05:32.250+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:05:39.339+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:05:44.324+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:05:46.527+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:07:59.323+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:08:02.555+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:10:54.327+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:10:59.334+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:11:02.852+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:11:46.620+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:11:49.326+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:29.324+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2336,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:34.320+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2336,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:39.169+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2336,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:32.503+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:46.713+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:54.323+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2336,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:04.324+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2336,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 2,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:09.120+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2227,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:02.340+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 90000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:16.504+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 1688,
+              "limit": 0
+            },
+            {
+              "startPeriod": 1698,
+              "limit": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "transaction_id": 64,
+      "charge_point_id": "HVC18",
+      "connector_id": 1,
+      "vehicle_id": "VID:001681052E9C",
+      "start_time": "2025-12-30T23:10:38.728Z",
+      "stop_time": null,
+      "meter_start": 185484,
+      "meter_stop": null,
+      "energy_consumed_kwh": null,
+      "stop_reason": null,
+      "authorization_status": "Accepted",
+      "has_cms_profile": true,
+      "profile_update_count": 9,
+      "profile_summary": "CMS PROFIEL ACTIEF - 9 update(s), initial: 5000W, max: 90000W",
+      "charging_profiles": [
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:10:54.482+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 1837,
+              "limit": 45000
+            },
+            {
+              "startPeriod": 2182,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:10:59.470+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 1826,
+              "limit": 45000
+            },
+            {
+              "startPeriod": 2171,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:11:49.411+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 1826,
+              "limit": 22500
+            },
+            {
+              "startPeriod": 2171,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:29.385+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 1826,
+              "limit": 22500
+            },
+            {
+              "startPeriod": 2171,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:34.449+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 1826,
+              "limit": 22500
+            },
+            {
+              "startPeriod": 2171,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:39.228+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 1826,
+              "limit": 22500
+            },
+            {
+              "startPeriod": 2171,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:54.402+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2171,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:04.410+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2171,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 5000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:09.175+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 5000
+            },
+            {
+              "startPeriod": 2007,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "transaction_id": 173,
+      "charge_point_id": "HVC03",
+      "connector_id": 1,
+      "vehicle_id": "VID:001681052F46",
+      "start_time": "2025-12-30T23:05:05.282Z",
+      "stop_time": null,
+      "meter_start": 489660,
+      "meter_stop": null,
+      "energy_consumed_kwh": null,
+      "stop_reason": null,
+      "authorization_status": "Accepted",
+      "has_cms_profile": true,
+      "profile_update_count": 13,
+      "profile_summary": "CMS PROFIEL ACTIEF - 13 update(s), initial: 8000W, max: 90000W",
+      "charging_profiles": [
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:05:30.376+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2168,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:05:35.634+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:05:45.398+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2057,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:08:00.302+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:10:55.704+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:11:01.094+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:11:50.356+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:30.093+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:35.288+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:40.270+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:13:55.455+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:05.047+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2151,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        },
+        {
+          "profile_id": 1,
+          "purpose": "TxProfile",
+          "kind": "Absolute",
+          "rate_unit": "W",
+          "initial_limit": 8000,
+          "max_limit": 90000,
+          "timestamp": "2025-12-31T00:14:09.953+01:00",
+          "periods": [
+            {
+              "startPeriod": 0,
+              "limit": 8000
+            },
+            {
+              "startPeriod": 2057,
+              "limit": 90000
+            },
+            {
+              "startPeriod": 3590,
+              "limit": 0
+            },
+            {
+              "startPeriod": 3600,
+              "limit": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
